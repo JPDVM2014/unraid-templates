@@ -14,7 +14,7 @@ See it as a bookmark manager and a read later tool.</Overview>
   <Category>Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL/>
-  <Icon>https://codeberg.org/repo-avatars/05b1262f738e1417e82c889d8dcb6ba7167a2d266b28d620590f521e58e34a07</Icon>
+  <Icon>https://raw.githubusercontent.com/JPDVM2014/unraid-templates/main/images/readeck-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
